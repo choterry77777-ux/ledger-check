@@ -1,0 +1,11 @@
+{
+  "currency": "USD",
+  "records": 5,
+  "unique_entries": 4,
+  "duplicate_records": 1,
+  "raw_signed_total": "20.00",
+  "duplicate_adjustment": "-3.00",
+  "credits": "20.00",
+  "refunds": "3.00",
+  "net": "17.00"
+}

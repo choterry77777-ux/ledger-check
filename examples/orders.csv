@@ -1,0 +1,6 @@
+entry_id,kind,currency,amount,original_id
+P-041,credit,USD,12.00,
+P-042,credit,USD,3.00,
+P-042,credit,USD,3.00,
+P-043,credit,USD,5.00,
+R-044,refund,USD,3.00,P-043

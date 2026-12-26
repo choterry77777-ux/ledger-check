@@ -1,0 +1,10 @@
+English,Korean,Field
+event ID,거래 번호,entry_id
+credit,입금,credit
+refund,환불,refund
+original credit ID,원래 입금의 거래 번호,original_id
+amount,금액,amount
+currency,통화,currency
+raw signed total,중복을 포함한 합계,raw_signed_total
+duplicate adjustment,중복 조정액,duplicate_adjustment
+net,순액,net

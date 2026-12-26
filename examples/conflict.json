@@ -1,0 +1,37 @@
+[
+  {
+    "entry_id": "P-041",
+    "kind": "credit",
+    "currency": "USD",
+    "amount": "12.00",
+    "original_id": ""
+  },
+  {
+    "entry_id": "P-042",
+    "kind": "credit",
+    "currency": "USD",
+    "amount": "3.00",
+    "original_id": ""
+  },
+  {
+    "entry_id": "P-042",
+    "kind": "credit",
+    "currency": "USD",
+    "amount": "4.00",
+    "original_id": ""
+  },
+  {
+    "entry_id": "P-043",
+    "kind": "credit",
+    "currency": "USD",
+    "amount": "5.00",
+    "original_id": ""
+  },
+  {
+    "entry_id": "R-044",
+    "kind": "refund",
+    "currency": "USD",
+    "amount": "3.00",
+    "original_id": "P-043"
+  }
+]
