@@ -24,6 +24,10 @@ The first two commands should give the same [result](examples/result.json). The 
 
 A different way to check the result is to sum the three distinct credits and subtract the one partial refund. The refund R-044 applies to P-043. P-042 and R-044 have the same amount but different IDs, so both count.
 
+## Want to check a different export?
+
+[Request a small offline tool](https://cholab.kr/make/en/) or [describe it in Korean](https://cholab.kr/make/). For example, you could ask for a CSV importer that keeps leading zeroes, flags duplicate IDs and saves rejected rows. Give one made-up input and its expected output. The first three eligible builds across BaseSlip are free, one per person. Check availability before requesting. Free requests never require a review, signup or payment.
+
 ## Decide whether the rule fits
 
 Use one complete export from one account. Include the original credits for all refunds, even if the credit is dated before the refund report. The order of the rows does not matter. Each ID must represent one immutable event. A second snapshot of the same balance, a pending event and a correction to an earlier entry all require different rules.
