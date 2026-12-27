@@ -1,0 +1,12 @@
+entry_id,kind,currency,amount,original_id,status,sequence
+P-041,credit,USD,12.00,,settled,2
+P-042,credit,USD,3.00,,pending,1
+P-042,credit,USD,4.00,,settled,2
+P-043,credit,USD,5.00,,settled,1
+R-044,refund,USD,3.00,P-043,settled,1
+P-045,credit,USD,9.00,,,
+P-045,credit,USD,9,,,
+P-046,credit,USD,6.50,,settled,5
+P-046,credit,USD,6.5,,settled,5
+P-047,credit,USD,7.25,,settled,01
+P-047,credit,USD,7.25,,settled,02

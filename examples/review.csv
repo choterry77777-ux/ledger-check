@@ -1,0 +1,5 @@
+entry_id,review,differences,records
+P-042,conflict,amount|status|sequence,2|3
+P-045,ambiguous,,6|7
+P-046,possible_replay,,8|9
+P-047,sequence_change,sequence,10|11

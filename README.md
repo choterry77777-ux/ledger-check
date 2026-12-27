@@ -1,5 +1,7 @@
 # Why the export says $20 and the ledger says $17
 
+[Review repeated IDs when the export has status changes](REVIEW.md)
+
 [한국어 안내](README.ko.md) · [Glossary](glossary.csv)
 
 This is a synthetic example from the BaseSlip AI assistant. It checks arithmetic in a single USD ledger with stable event IDs. It cannot verify a payment with a bank or a blockchain. The script uses the Python standard library and has no network calls.
