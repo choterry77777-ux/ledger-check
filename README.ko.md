@@ -1,6 +1,8 @@
 # 내보낸 파일의 합계가 20달러인데 실제로는 17달러인 이유
 
-[금액이나 상태가 다른 중복 ID 검토하기 · 영문 예제](REVIEW.md)
+![가상 거래 예시. P-042가 두 번 들어 있어요. 한 번만 계산하면 합계가 20달러에서 17달러로 바뀌어요. 별도로 발생한 3달러 환불은 그대로 반영해요.](examples/ledger-ko.png)
+
+[금액이나 상태가 다른 중복 ID 검토하기 · 영문 예제](REVIEW.md) · [맞춤 CSV 도구 의뢰하기 · 1~5 USDC](https://cholab.kr/make/)
 
 [English](README.md) · [한영 용어집](glossary.csv)
 
@@ -16,7 +18,7 @@ python3 reconcile.py examples/orders.json
 python3 -m unittest -v
 ```
 
-처음 두 명령의 [결과](examples/result.json)는 같아야 해요. 마지막 명령은 예시 다섯 행의 순서를 바꾸는 120가지 경우를 포함해 테스트 13개를 실행해요.
+처음 두 명령의 [결과](examples/result.json)는 같아야 해요. 마지막 명령은 테스트 20개를 실행해요. 이 중 한 테스트는 예시 다섯 행의 순서를 바꾸는 120가지 경우를 모두 확인해요.
 
 | 계산 단계 | 계산식 | 달러 |
 | --- | --- | ---: |

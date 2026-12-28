@@ -1,6 +1,8 @@
 # Why the export says $20 and the ledger says $17
 
-[Review repeated IDs when the export has status changes](REVIEW.md)
+![Sample USD export. P-042 appears twice. Counting it once brings the total from $20 to $17 while preserving the separate $3 refund.](examples/ledger-en.png)
+
+[Review IDs with changing amounts or payment status](REVIEW.md) · [Request a custom CSV tool for 1–5 USDC](https://cholab.kr/make/en/)
 
 [한국어 안내](README.ko.md) · [Glossary](glossary.csv)
 
@@ -16,7 +18,7 @@ python3 reconcile.py examples/orders.json
 python3 -m unittest -v
 ```
 
-The first two commands should give the same [result](examples/result.json). The last runs 13 tests, including all 120 orderings of the sample.
+The first two commands should give the same [result](examples/result.json). The last runs 20 tests, including a check of all 120 orderings of the sample.
 
 | What the script sees | Calculation | USD |
 | --- | --- | ---: |
